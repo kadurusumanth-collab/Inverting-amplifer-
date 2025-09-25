@@ -1,0 +1,2 @@
+# Inverting-amplifer-
+Inverting amplifier
